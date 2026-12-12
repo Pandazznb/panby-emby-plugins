@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "plugins": [
+    {
+      "id": "panby.rt-interface",
+      "path": "plugins/rt-interface"
+    }
+  ]
+}

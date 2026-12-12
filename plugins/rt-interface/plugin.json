@@ -1,0 +1,29 @@
+{
+  "id": "panby.rt-interface",
+  "name": "接口中心",
+  "version": "1.0.0",
+  "sdkVersion": "1",
+  "entry": "plugin.py:Plugin",
+  "permissions": [
+    "rt.interface.manage"
+  ],
+  "author": {
+    "name": "Panby"
+  },
+  "description": "在 Panby Emby 中切换当前使用的接口程序，并查看脱敏后的接口运行状态。",
+  "actions": {
+    "apply": {
+      "name": "保存并切换接口"
+    },
+    "test": {
+      "name": "测试当前接口"
+    }
+  },
+  "queries": {
+    "status": {
+      "name": "读取接口运行状态"
+    }
+  },
+  "triggers": [],
+  "ui": []
+}
